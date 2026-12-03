@@ -10,3 +10,4 @@ Add, subtract, multiply and divide two numbers; display the result.
 Run: python3 calculator.py
 Operations: + - * / (two numbers)
 ./run.sh  also runs this. to stop, ctrl+c
+./check.sh also runs the quality check
